@@ -1,0 +1,7 @@
+MTConnectAgent	KEYWORD1
+onExecution	KEYWORD2
+onParts	KEYWORD2
+onConnect	KEYWORD2
+onDisconnect	KEYWORD2
+setInterval	KEYWORD2
+setAutomaticOnly	KEYWORD2
