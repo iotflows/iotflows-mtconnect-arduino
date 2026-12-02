@@ -42,6 +42,14 @@ This short version assumes each IoTFlows asset has the same name as its MTConnec
 
 The ESP32 stays connected to IoTFlows. If it loses power or its connection, IoTFlows sets its assets to `UNKNOWN`.
 
+### Machine network without internet
+
+If the agent is on a network without internet access, connect the ESP32 to both: Ethernet to the machine network, WiFi to the internet. **File > Examples > IoTFlows MTConnect > EthernetLan** does this with a W5500 Ethernet module on SPI:
+
+- Set the W5500 pins to your wiring.
+- Give the ESP32 a fixed address on the machine network, in the same subnet as the agent. The example sets no gateway on Ethernet, so internet traffic always goes over WiFi.
+- Select **Tools > Partition Scheme > Huge APP**. WiFi, Ethernet and TLS together don't fit the default partition.
+
 ## Callbacks
 
 | Callback       | Arguments | When |
